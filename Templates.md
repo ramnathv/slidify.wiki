@@ -45,8 +45,19 @@ You can define any portion of your slide as a named block by using `***` followe
 
 ## More Uses 
 
-Templates can be used to simplify slide design considerably by recognizing standard layouts. For example, it is easy to provide templates for the size slide types that Google Docs provides.
+Templates can be used to simplify slide design considerably by recognizing standard layouts. For example, it is easy to provide templates for the six slide types that Google Docs provides.
 
 * title-only
-* title-plus-body
+* title-and-body
+* title-and-two-cols
+* title
 * caption
+* blank
+
+The possibilities are endless. For example, if you are teaching a class on statistics, you will have slides that follow a specific pattern like 
+
+1. Start with the definition
+2. Explain its meaning
+2. Provide an example
+
+It is easy to encode such design patterns within a `slidify` template, which makes it easy to write complex slides in no time.
