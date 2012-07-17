@@ -42,3 +42,11 @@ The `header` and `content` elements in the template are automatically included i
     - point 3
     
 You can define any portion of your slide as a named block by using `***` followed by the block name.
+
+## More Uses 
+
+Templates can be used to simplify slide design considerably by recognizing standard layouts. For example, it is easy to provide templates for the size slide types that Google Docs provides.
+
+* title-only
+* title-plus-body
+* caption
