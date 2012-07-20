@@ -12,11 +12,11 @@ A template is just a mustache partial that can use any elements returned by the 
     
 {{{ content }}}
     
-<div class='left' style='float:left;width:48%>
+<div class='left' style='float:left;width:48%'>
  {{{ left }}}
 </div
     
-<div class='right' style='float:right;width:48%>
+<div class='right' style='float:right;width:48%'>
  {{{ right }}}
 </div>
 ```    
