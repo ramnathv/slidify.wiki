@@ -61,3 +61,16 @@ The possibilities are endless. For example, if you are teaching a class on stati
 2. Provide an example
 
 It is easy to encode such design patterns within a `slidify` template, which makes it easy to write complex slides in no time.
+
+## Template Inheritance
+
+Slidify templates allow template inheritance. Let us take a simpler example to illustrate the idea. Suppose, you want to add a footer to all slides including a logo. Essentially, you want the `{{{ content }}}` portion of the slide template to be replaced by `{{{ content }}}` + footer. Here is how you can do it.
+
+```html
+---
+layout: slide
+---
+{{{ content }}}
+<footer class = 'logo'>
+  <img src = 'path/to/logo'></img>
+</footer>
