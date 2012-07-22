@@ -6,42 +6,41 @@ Sometimes it takes more than CSS to achieve a certain layout and style for your 
 
 A template is just a mustache partial that can use any elements returned by the slidify parser. The template for this particular layout would be
 
-```html
-{{{ header }}}
-<hr noshade size = 4 color = 'red'>
-    
-{{{ content }}}
-    
-<div class='left' style='float:left;width:48%'>
- {{{ left }}}
-</div
-    
-<div class='right' style='float:right;width:48%'>
- {{{ right }}}
-</div>
-```    
+```
+<article class="{{ classes }}" id="{{ id }}">
+  {{{ header }}}
+  <hr noshade size=4 color='red'>  
+  {{{ content }}}  
+  <div class='left' style='float:left;width:48%'>
+   {{{ left }}}
+  </div>    
+  <div class='right' style='float:right;width:48%'>
+   {{{ right }}}
+  </div>
+</article>
+```
+ 
 
 ### Write Slide ###
 
-The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. Here is how you would do it.
+The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. You can define any portion of your slide as a named block by using `***` followed by the block name as shown below.
 
-    ### Two Column Layout
+```
+### Two Column Layout   
+This slide has two columns
     
-    This slide has two columns
+*** left
     
-    *** left
+- point 1
+- point 2
+- point 3
     
-    - point 1
-    - point 2
-    - point 3
-    
-    *** right
-    
-    - point 1
-    - point 2
-    - point 3
-    
-You can define any portion of your slide as a named block by using `***` followed by the block name.
+*** right
+
+- point 1
+- point 2
+- point 3
+```
 
 ## More Uses 
 
@@ -64,9 +63,20 @@ It is easy to encode such design patterns within a `slidify` template, which mak
 
 ## Template Inheritance
 
-Slidify templates allow template inheritance. Let us take a simpler example to illustrate the idea. Suppose, you want to add a footer to all slides including a logo. Essentially, you want the `{{{ content }}}` portion of the slide template to be replaced by `{{{ content }}}` + footer. Here is how you can do it.
+Slidify templates allow template inheritance. Let us take a simpler example to illustrate the idea. Suppose, you want to add a footer to all slides including a logo. You have two options.
 
-```html
+Option 1 would be to rewrite the entire slide template.
+
+```
+<article class = "{{classes}}" id = "{{id}}">
+  {{{ header }}}
+  {{{ content }}}
+</article>
+```
+
+Essentially, you want the `{{{ content }}}` portion of the slide template to be replaced by `{{{ content }}}` + footer. Here is how you can do it.
+
+```
 ---
 layout: slide
 ---
@@ -74,3 +84,4 @@ layout: slide
 <footer class = 'logo'>
   <img src = 'path/to/logo'></img>
 </footer>
+```
