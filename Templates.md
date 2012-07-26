@@ -96,7 +96,6 @@ Slidify templates can accept parameters which expands its power. Let us return t
 ---
 layout: slide
 ---
-<hr noshade size=4 color='red'>  
 {{{ content }}}  
 <div class='left' style='float:left;width:{{{ w1 }}}'>
  {{{ left }}}
