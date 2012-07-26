@@ -85,3 +85,43 @@ layout: slide
   <img src = 'path/to/logo'></img>
 </footer>
 ```
+
+## Templates with Parameters
+
+Slidify templates can accept parameters which expands its power. Let us return to the case of two column layouts. Often times, we would like to tweak with the width parameter of the two columns. We can achieve this by rewriting our two column template using parameters, and then passing them on using slide level metadata. Here are the steps
+
+1. Write Template
+
+```
+---
+layout: slide
+---
+<hr noshade size=4 color='red'>  
+{{{ content }}}  
+<div class='left' style='float:left;width:{{{ w1 }}}'>
+ {{{ left }}}
+</div>    
+<div class='right' style='float:right;width:{{{ w2 }}}'>
+ {{{ right }}}
+</div>
+```
+
+2. Write Slide
+
+```
+--- &twocol w1:40% w2:60%
+### Two Column Layout   
+This slide has two columns
+    
+*** left
+    
+- point 1
+- point 2
+- point 3
+    
+*** right
+
+- point 1
+- point 2
+- point 3
+```
