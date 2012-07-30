@@ -65,16 +65,21 @@ It is easy to encode such design patterns within a `slidify` template, which mak
 
 Slidify templates allow template inheritance. Let us take a simpler example to illustrate the idea. Suppose, you want to add a footer to all slides including a logo. You have two options.
 
-Option 1 would be to rewrite the entire slide template.
+Option 1 would be to rewrite the entire slide template, adding the footer after `{{{ content }}}`.
 
 ```
 <article class = "{{classes}}" id = "{{id}}">
   {{{ header }}}
   {{{ content }}}
+  <footer class = 'logo'>
+    <img src = 'path/to/logo'></img>
+  </footer>
 </article>
 ```
 
-Essentially, you want the `{{{ content }}}` portion of the slide template to be replaced by `{{{ content }}}` + footer. Here is how you can do it.
+There are two reasons this is not efficient. One, it is unnecessary repetition of code. Two, when the default template is modified, you need to manually propagate the changes to ensure templates are in sync. This is where template inheritance comes to play. 
+
+Note that what you are doing is essentially, replacing the `{{{ content }}}` portion of the slide template by `{{{ content }}}` + footer. The modified template using inheritance is shown below. The YAML front matter indicates that this template inherits from `slide`. The body of the template is used to replace `{{{ content }}}` in the parent template, thereby achieving what we wanted.
 
 ```
 ---
