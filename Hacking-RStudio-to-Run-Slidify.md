@@ -1,6 +1,6 @@
 A simple way to hack `RStudio` to get a one-click interface to Slidify is to add these lines to the `.Rprofile` file in your slide directory. 
 
-```r
+```R
 options(rstudio.markdownToHTML = 
   function(inputFile, outputFile) {
     require(slidify)
