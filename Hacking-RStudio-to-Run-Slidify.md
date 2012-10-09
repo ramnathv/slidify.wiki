@@ -1,4 +1,4 @@
-A simple way to hack `RStudio` to get a one-click interface to Slidify is to add these lines to the `.Rprofile` file in your slide directory. 
+A simple way to hack `RStudio` to get a one-click interface to Slidify using the `Knit HTML` button, is to add these lines to the `.Rprofile` file in your slide directory. 
 
 ```R
 options(rstudio.markdownToHTML = 
@@ -9,7 +9,7 @@ options(rstudio.markdownToHTML =
 )
 ```
 
-This tells RStudio to use Slidify as the rendering function for your Rmd file. We set `knit_deck` to FALSE, since the `Knit to HTML` button first **knits** the file before passing it on to the rendering function. For more details, please refer to this RStudio article on [custom rendering]
+This tells RStudio to use Slidify as the rendering function for your Rmd file. We set `knit_deck` to FALSE, since the `Knit HTML` button first **knits** the file before passing it on to the rendering function. For more details, please refer to this RStudio article on [custom rendering]
 (http://rstudio.org/docs/authoring/markdown_custom_rendering)
 
-**Warning:** This alters the behavior of the `Knit to HTML` button as a result of which, you will not be able to convert regular Rmd files in the slide directory to HTML using the button.
+**Warning:** This alters the behavior of the `Knit HTML` button as a result of which, you will not be able to convert regular Rmd files in the slide directory to HTML using the button.
