@@ -1,11 +1,11 @@
 This is a draft highlighting key features of slidify.
 
-1. Author using Markdown.
-2. Executable Code Chunks
-3. Publish Easily to Github/RPubs/Heroku
-4. Customize using Layouts
-5. Extend with Widgets
-6. Fully Modular Design
+1. Author using `markdown`.
+2. Choose an HTML5 `framework`
+2. Embed Code Chunks with `knitr`
+3. Customize using `layouts`
+5. Extend using `widgets`
+6. Publish using `git`
 
 I think three features set `slidify` apart from the rest of the HTML5 to Markdown converters.
 
