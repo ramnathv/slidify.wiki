@@ -16,6 +16,6 @@ Here is a more detailed description about the key selling points of `slidify`.
 
 1. Supports multiple HTML5 frameworks.
 2. Syntax highlighting out of the box (highlight.js, prettify, highlightR)
-3. Layouts to provide finer control over design.
-4. Widgets to extend functionality
-5. Easy Publishing (gh-pages, heroku, dropbox, rpubs)
+3. Finer control over slide design using **layouts**.
+4. Extend functionality easily with **widgets**.
+5. Publish easily (gh-pages, heroku, dropbox, rpubs)
