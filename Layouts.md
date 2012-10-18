@@ -56,14 +56,6 @@ Layouts can be used to simplify slide design considerably by recognizing standar
 * caption
 * blank
 
-The possibilities are endless. For example, if you are teaching a class on statistics, you might have slides that follow a specific pattern like 
-
-1. Start with the definition
-2. Explain its meaning
-2. Provide an example
-
-It is easy to encode such design patterns within a `slidify` template, which makes it easy to write complex slides in no time.
-
 ## Layout Inheritance
 
 Slidify layouts allow template inheritance. Let us take a simpler example to illustrate the idea. Suppose, you want to add a footer to all slides including a logo. You have two options.
@@ -100,7 +92,7 @@ layout: slide
 
 ## Layouts with Parameters
 
-Slidify layouts can accept parameters which expands its power. Let us return to the case of two column layouts. Often times, we would like to tweak with the width parameter of the two columns. We can achieve this by rewriting the two column layout using parameters, and then passing them on using slide level metadata. Here are the steps
+Slidify layouts can accept parameters which expands its power. Let us return to the case of two column layouts. Suppose you want slides with different column widths. We can achieve this by rewriting the two column layout using parameters, and then passing them on using slide level metadata. Here are the steps
 
 1. Write Layout
 
@@ -138,3 +130,13 @@ This slide has two columns
 ```
 
 Note. Slide level metadata are specified as `key:value` pairs. Commonly specified metadata like `id`, `class` and `layout` can also be identified by prefixing with punctuation marks `#`, `.` and `&` respectively. Spaces can be used ONLY to separate key:value pairs and not within a pair. This is a limitation of the metadata parser and will be relaxed in future versions of slidify
+
+**Miscellaneous Uses**
+
+The possibilities are endless. For example, if you are teaching a class on statistics, you might have slides that follow a specific pattern like 
+
+1. Start with the definition
+2. Explain its meaning
+2. Provide an example
+
+It is easy to encode such design patterns within a `slidify` template, which makes it easy to write complex slides in no time.
