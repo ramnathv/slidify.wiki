@@ -1,6 +1,28 @@
 # Layouts ##
 
-Sometimes it takes more than CSS to achieve a certain layout and style for your slide. For example, suppose you want a two column layout and a red horizontal rule after the title. Here is how you can do it using layouts in slidify.
+A layout is a mustache template that specifies the markup to be used while rendering a slide deck. Layouts allow a clean separation of content from design, thereby allowing the same markdown document to be rendered using multiple HTML5 frameworks.
+
+Let us start by looking at the default slide template used by Slidify.
+
+```html
+<!-- default slide template for the framework io2012 -->
+<slide class="{{ class }}" id="{{ id }}" style="background:{{ bg }};">
+  <hgroup>
+    {{{ header }}}
+  </hgroup>
+  <article>
+    {{{ content }}}  
+  </article>
+</slide>
+```
+
+The
+
+
+
+Sometimes it takes more than CSS to achieve a certain layout and style for your slide. 
+
+For example, suppose you want a two column layout and a red horizontal rule after the title. Here is how you can do it using layouts in slidify.
 
 ### Define Layout ###
 
