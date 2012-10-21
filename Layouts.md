@@ -1,9 +1,34 @@
-# Layouts ##
+## Layouts ##
 
-A layout is a mustache template that specifies the markup to be used while rendering a slide deck. Layouts allow a clean separation of content from design, thereby allowing the same markdown document to be rendered using multiple HTML5 frameworks.
+A layout is a mustache template that specifies the markup to be used while rendering a slide deck. Layouts allow a clean separation of content from design, thereby allowing the same markdown document to be rendered using multiple HTML5 frameworks. The best way to understand layouts is to follow a slide through slidify
 
-Let us start by looking at the default slide template used by Slidify.
+### Slide
 
+```md
+--- .class1 #id1
+
+## Slide Title
+
+Slide Contents
+```
+
+
+### Parsed Slide
+```r
+$id
+[1] "id1"
+
+$class
+[1] "class1"
+
+$header
+[1] "<h2>Slide Title</h2>"
+
+$content
+[1] "<p>Slide Contents</p>\n"
+```
+
+### Layout
 ```html
 <!-- default slide template for the framework io2012 -->
 <slide class="{{ class }}" id="{{ id }}" style="background:{{ bg }};">
@@ -16,7 +41,12 @@ Let us start by looking at the default slide template used by Slidify.
 </slide>
 ```
 
-The
+Now consider the following slide written in R Markdown
+
+
+
+Slidify parses this slide into its constituent elements
+
 
 
 
