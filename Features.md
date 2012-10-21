@@ -19,3 +19,8 @@ Here is a more detailed description about the key selling points of `slidify`.
 3. Finer control over slide design using **layouts**.
 4. Extend functionality easily with **widgets**.
 5. Publish easily (gh-pages, heroku, dropbox, rpubs)
+
+### Points to Highlight
+
+1. Slidify makes it easy to author a presentation by writing your slides in `markdown`. 
+2. Slidify uses `knitr` to execute code chunks written in multiple programming languages and weaving the output seamlessly to create reproducible slide decks.
