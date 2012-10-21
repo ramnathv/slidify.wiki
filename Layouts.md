@@ -36,24 +36,25 @@ $content
 <!-- default slide template for the framework io2012 -->
 <slide class="{{ class }}" id="{{ id }}" style="background:yellow;">
   <hgroup>
-    <h2>Slide Title</h2>
+    {{{ header }}}
   </hgroup>
   <article>
-    <p>Slide Contents</p>\n
+    {{{ content }}}
   </article>
 </slide>
 ```
 
 ### Rendered Slide
-
+```html
 <slide class="class1" id="id" style="background:{{ bg }};">
   <hgroup>
-    {{{ header }}}
+    <h2>Slide Title</h2>
   </hgroup>
   <article>
-    {{{ content }}}  
+    <p>Slide Contents</p>\n 
   </article>
 </slide>
+```
 
 
 
