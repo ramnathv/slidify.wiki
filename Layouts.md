@@ -4,7 +4,7 @@ A layout is a mustache template that specifies the markup to be used while rende
 
 ### Slide
 
-```md
+```
 --- .class1 #id1 bg:yellow
 
 ## Slide Title
@@ -15,7 +15,7 @@ Slide Contents
 
 ### Parsed Slide
 
-```r
+```
 $id
 [1] "id1"
 
@@ -34,9 +34,9 @@ $content
 
 ### Layout
 
-```html
+```
 <!-- default slide template for the framework io2012 -->
-<slide class="{{ class }}" id="{{ id }}" style="background:yellow;">
+<slide class="{{ class }}" id="{{ id }}" style="background:{{bg}};">
   <hgroup>
     {{{ header }}}
   </hgroup>
@@ -48,8 +48,8 @@ $content
 
 ### Rendered Slide
 
-```html
-<slide class="class1" id="id" style="background:{{ bg }};">
+```
+<slide class="class1" id="id" style="background:yellow;">
   <hgroup>
     <h2>Slide Title</h2>
   </hgroup>
