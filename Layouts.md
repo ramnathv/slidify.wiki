@@ -4,7 +4,7 @@ A layout is a mustache template that specifies the markup to be used while rende
 
 ### Slide
 
-```markdown
+```md
 --- .class1 #id1 bg:yellow
 
 ## Slide Title
@@ -14,6 +14,7 @@ Slide Contents
 
 
 ### Parsed Slide
+
 ```r
 $id
 [1] "id1"
