@@ -32,6 +32,7 @@ $content
 ```
 
 ### Layout
+
 ```html
 <!-- default slide template for the framework io2012 -->
 <slide class="{{ class }}" id="{{ id }}" style="background:yellow;">
@@ -45,6 +46,7 @@ $content
 ```
 
 ### Rendered Slide
+
 ```html
 <slide class="class1" id="id" style="background:{{ bg }};">
   <hgroup>
