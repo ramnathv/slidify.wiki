@@ -4,7 +4,7 @@ A simple way to hack `RStudio` to get a one-click interface to Slidify using the
 
 ```
 options(rstudio.markdownToHTML = 
-  function(inputFile, outputFile) {
+  function(inputFile, outputFile){
     require(slidify)
     slidify(inputFile, outputFile, knit_deck = F) 
   }
