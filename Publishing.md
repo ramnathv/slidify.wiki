@@ -22,5 +22,33 @@ git commit -a -m 'push to gh-pages'
 git push github gh-pages
 ```
 
+## Alternate Approach
+
+An alternate approach is to initialize the slide directory as the master branch, generate the slide deck in a different directory, and initializing it as a gh-pages branch.
+
+```
+USER := ramnathv
+REPO := mydeck
+
+init:
+  git init
+  git add .
+  git commit -a -m 'initial commit'
+
+deck:
+  mkdir static 
+  cp . static
+  
+  
+
+deploy:
+  cd $(REPO) && \
+  git init . && \
+  git add . && \
+  git commit -m 'update blog'; \
+  git push git@github.com:$(USER)/$(REPO) master:gh-pages --force && \
+  rm -rf .git && \
+  cd ../..
+```
 
 
