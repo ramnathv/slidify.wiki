@@ -59,3 +59,8 @@ The objective of this note is to compare the feature set across HTML5 slide gene
 2. powerful templating mechanism to render beautiful layouts.
 3. syntax highlighting out of the box.
 4. executes code in multiple languages
+
+These are some projects on github that I found to be very similar to `slidify`.
+
+1. [Slide-Em-Up](http://github.com/nono/slide-em-up)
+2. [Slideshow](http://github.com/geraldb/slideshow)
