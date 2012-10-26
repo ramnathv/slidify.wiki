@@ -1,4 +1,5 @@
-### Features
+### Slidify
 
+- [[Features]]
 - [[Layouts]]
 - [[Widgets]]
