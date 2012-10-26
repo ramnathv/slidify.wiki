@@ -4,6 +4,8 @@ A layout is a mustache template that specifies the markup to be used while rende
 
 ### Slide
 
+Consider a simple text slide shown below. 
+
 ```
 --- .class1 #id1 bg:yellow
 
@@ -14,6 +16,8 @@ Slide Contents
 
 
 ### Parsed Slide
+
+Slidify parses this slide into metadata and content elements.
 
 ```
 $id
@@ -34,6 +38,8 @@ $content
 
 ### Layout
 
+The default slide layout used by the `io2012` framework is shown below. Note that the mustache template has placeholders for the metadata and content elements returned by the parser.
+
 ```
 <!-- default slide template for the framework io2012 -->
 <slide class="{{ class }}" id="{{ id }}" style="background:{{bg}};">
@@ -47,6 +53,8 @@ $content
 ```
 
 ### Rendered Slide
+
+Slidify uses `whisker` to render the final html by passing the parsed data to the layout file.
 
 ```
 <slide class="class1" id="id" style="background:yellow;">
