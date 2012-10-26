@@ -68,3 +68,14 @@ These are some projects on github that I found to be very similar to `slidify`.
 #### Tutorial on HTML5 Slides
 
 1. [Google IO2012 Tutorial](http://io12-css-codelab.appspot.com/lessons/index.html)
+
+### Why HTML5 Slides
+
+I think it would be neat to create a presentation that highlights the advantages of an HTML5 deck. Here is a list of cool things that it could include.
+
+1. Dynamic Polls
+2. Wolfram Demos
+3. Videos
+4. Flash Demos
+5. Google Forms
+6. Quiz
