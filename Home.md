@@ -1,1 +1,4 @@
-Welcome to the slidify wiki!
+### Features
+
+- [[Layouts]]
+- [[Widgets]]
