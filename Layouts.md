@@ -158,7 +158,7 @@ layout: slide
 
 Slidify layouts can accept arbitrary parameters which expands its power. Let us return to the case of two column layouts. Suppose you want slides with different column widths. We can achieve this by rewriting the two column layout using parameters, and then passing them on to the layout using slide level metadata. Here are the steps
 
-1. Write Layout
+**Layout**
 
 Note that the placeholders `w1` and `w2` are parameters that control the width of the two columns, and are provided by the slide.
 
@@ -175,7 +175,7 @@ layout: slide
 </div>
 ```
 
-2. Write Slide
+**Slide**
 
 You can include arbitrary metadata for any slide using `key:value` pairs.
 
