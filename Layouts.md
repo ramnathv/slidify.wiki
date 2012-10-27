@@ -65,20 +65,11 @@ Slidify uses `whisker` to render the final html by passing the parsed data to th
 </slide>
 ```
 
+## Customizing Layouts
 
-
-Slidify parses this slide into its constituent elements
-
-
-
-
-Sometimes it takes more than CSS to achieve a certain layout and style for your slide. 
-
-For example, suppose you want a two column layout and a red horizontal rule after the title. Here is how you can do it using layouts in slidify.
+Sometimes it takes more than CSS to achieve a certain layout and style for your slide. For example, suppose you want a slide with a two column layout and a red horizontal rule after the title. Here is how you can do it using layouts in Slidify. Any layout saved in the `assets/layouts` folder is automatically read by Slidify
 
 ### Define Layout ###
-
-A layout is just a mustache template. It can use any data parsed by slidify.
 
 ```
 <slide class="{{ class }}" id="{{ id }}">
@@ -100,10 +91,9 @@ A layout is just a mustache template. It can use any data parsed by slidify.
  
 ### Write Slide ###
 
-The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. You can define any portion of your slide as a named block by using `***` followed by the block name as shown below.
-
+The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. You can define any portion of your slide as a named block by using an empty line and three stars `***` followed by the block name.
 ```
-### Two Column Layout   
+## Two Column Layout   
 This slide has two columns
     
 *** left
@@ -121,7 +111,7 @@ This slide has two columns
 
 ## More Uses 
 
-Layouts can be used to simplify slide design considerably by recognizing standard layouts. For example, it is easy to provide layouts for the six slide types that Google Docs or Powerpoint provides.
+Layouts can be used to simplify slide design considerably and keep things DRY. Slidify ships with layouts for the six slide types that Google Docs or Powerpoint provides.
 
 * title-only
 * title-and-body
@@ -132,9 +122,7 @@ Layouts can be used to simplify slide design considerably by recognizing standar
 
 ## Layout Inheritance
 
-Slidify layouts allow template inheritance. Let us take a simpler example to illustrate the idea. Suppose, you want to add a footer to all slides including a logo. You have two options.
-
-Option 1 would be to rewrite the entire slide template, adding the footer after `{{{ content }}}`.
+Consider the following use-case. Suppose you want to add a footer to all slides including a logo. An obvious way to do it is to rewrite the default slide template, adding the footer after `{{{ content }}}`, and saving it as `slide.html` in the `assets/layouts` folder. Note that user define layouts override system layouts of the same name.
 
 ```
 <slide class="{{ class }}" id="{{ id }}">
@@ -150,9 +138,11 @@ Option 1 would be to rewrite the entire slide template, adding the footer after 
 </slide>
 ```
 
-There are two reasons this is not efficient. One, it is not DRY and repeats code unnecessarily. Two, when the default layout is modified, you need to manually propagate the changes to ensure that layouts are in sync. This is where template inheritance comes to play. 
+There are two reasons this is not efficient. One, it is not DRY and repeats code unnecessarily. Two, when the default layout is modified, you need to manually modify the custom layout to ensure that layouts are in sync. This could happen when you decide to use a different HTML5 slide framework, which has a different markup for slides. This is where layout inheritance comes to play. 
 
-Note that what you are doing is essentially, replacing the `{{{ content }}}` portion of the slide layout by `{{{ content }}}` + footer. The modified layout using inheritance is shown below. The YAML front matter indicates that this template inherits from `slide`. The body of the layout is used to replace `{{{ content }}}` in the parent layout, thereby achieving what we wanted.
+Note that while defining your custom slide layout, you are essentially replacing the `{{{ content }}}` placeholder in the slide layout by `{{{ content }}}` + footer. Slidify provides a mechanism, where layouts can inherit from a parent layout, thereby simplifying the template considerably and keeping thing DRY. 
+
+The modified layout for this use-case using inheritance is shown below. The YAML front matter indicates that this template inherits from `slide`, which is the default slide layout. The body of the layout is used to replace `{{{ content }}}` in the parent layout, thereby achieving what we wanted.
 
 ```
 ---
@@ -166,9 +156,11 @@ layout: slide
 
 ## Layouts with Parameters
 
-Slidify layouts can accept parameters which expands its power. Let us return to the case of two column layouts. Suppose you want slides with different column widths. We can achieve this by rewriting the two column layout using parameters, and then passing them on using slide level metadata. Here are the steps
+Slidify layouts can accept arbitrary parameters which expands its power. Let us return to the case of two column layouts. Suppose you want slides with different column widths. We can achieve this by rewriting the two column layout using parameters, and then passing them on to the layout using slide level metadata. Here are the steps
 
 1. Write Layout
+
+Note that the placeholders `w1` and `w2` are parameters that control the width of the two columns, and are provided by the slide.
 
 ```
 ---
@@ -184,6 +176,8 @@ layout: slide
 ```
 
 2. Write Slide
+
+You can include arbitrary metadata for any slide using `key:value` pairs.
 
 ```
 --- &twocol w1:40% w2:60%
@@ -203,7 +197,7 @@ This slide has two columns
 - point 3
 ```
 
-Note. Slide level metadata are specified as `key:value` pairs. Commonly specified metadata like `id`, `class` and `layout` can also be identified by prefixing with punctuation marks `#`, `.` and `&` respectively. Spaces can be used ONLY to separate key:value pairs and not within a pair. This is a limitation of the metadata parser and will be relaxed in future versions of slidify
+> Note. Slide level metadata are specified as `key:value` pairs. Commonly specified metadata like `id`, `class` and `layout` can also be identified by prefixing with punctuation marks `#`, `.` and `&` respectively. Spaces can be used ONLY to separate key:value pairs and not within a pair. This is a limitation of the metadata parser and will be relaxed in future versions of slidify
 
 **Miscellaneous Uses**
 
