@@ -1,6 +1,6 @@
 I will now show you how you can install Slidify, use it to write a three page slide deck and publish it on Github, all in less than 5 minutes!
 
-**Step 0**: Install Slidify
+**Step 0: Install Slidify**
 
 Slidify is not on CRAN as yet and needs to be installed from `github`. You can use Hadley's `devtools` package to accomplish this easily.
 
