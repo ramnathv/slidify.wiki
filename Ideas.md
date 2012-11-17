@@ -1,7 +1,5 @@
 ### Hacking RStudio to Run Slidify
 
-NOTE. This hack works only with version 0.3.0 and above. These have not been pushed to the github repo as yet.
-
 A simple way to hack `RStudio` to get a one-click interface to Slidify using the `Knit HTML` button, is to add these lines to the `.Rprofile` file in your slide directory. 
 
 ```
