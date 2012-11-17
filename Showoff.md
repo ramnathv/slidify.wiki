@@ -1,6 +1,6 @@
 I can borrow some ideas about verbs from [showoff](http://github.com/schacon/showoff)
 
-```
+```yaml
 help  : Shows list of commands or help for one command
 add   : Add a new slide at the end in a given dir
 create: Create new showoff presentation
