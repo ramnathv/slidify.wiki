@@ -1,5 +1,7 @@
 Slidify makes it easy to publish your slide decks online.
 
+**NOTE:** This wiki page is outdated. I have wrapped these commands into a simple function `publish` which allows you to publish to github without bothering about the technicalities. For instructions see [here](http://www.slidify.org/publish.html)
+
 ### Github Pages
 
 **Initialize Git Repo as gh-pages Branch**
