@@ -1,29 +1,37 @@
 I need to come up with a more consistent set of names for slide and deck level metadata
 
+**Page**
+
+| **Variable**    | **Description**                       |
+|-----------------|---------------------------------------|
+| `page.content`  | The rendered content of the page      |
+| `page.title`    | The title of the page                 |
+| `page.date`     | The date assigned to the page         |
+| `page.tags`     | The list of tags assigned to the page |
+| `page.file`     | The filename with extension .Rmd      |
+| `page.link`     | The filename with extention .html     |
+| `page.filename` | The filename without any extension    |
+| `page.raw`      | The contents of the .Rmd file         |
+
+Note: Any custom front matter that you specify will be available under `page`. For example, if you specify `custom_css: true` in a page's front matter, that value will be available in templates as `page.custom_css`
+
 **Slide**
 
-```
-title    title without markup
-header   title with markup
-level    title header level
-content  body 
-html     content + header
-num      number
-id       id
-class    class
-rendered rendered slide
-```
-
-**Deck**
-
-```
-file      file name with extension .Rmd
-filename  file name without extension
-link      file name with extension .html
-raw       file contents in Rmd
-date
-```
-
+| **Variable**    | **Description**                       |
+|-----------------|---------------------------------------|
+| `slide.title`   | The title of the slide with no markup |
+| `slide.header`  | The title of the slide with markup    |
+| `slide.level`   | The title header level (h1 - h6)      |
+| `slide.content` | The contents of the slide sans header |
+| `slide.html`    | The contents of the slide with header |
+| `slide.num`     | The number of the slide               |
+| `slide.id`      | The id assigned to the slide          |
+| `slide.class`   | The class assigned to the slide       |
+| `slide.bg`      | The background assigned to the slide  |
+| `slide.block`   | The slide block named block           |
+| `slide.blocks`  | The slide blocks which are not named  |
+| `slide.rendered`| The rendered slide                    |
+ 
 ***Notes***
 
 1. I should think of changing the variable `url` since it prevents me from defining `post.url` which is naturally expected to resolve to the url of the post. Potential replacement candidates are `urls` or `paths`.
