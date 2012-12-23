@@ -46,12 +46,12 @@ The default slide layout used by the `io2012` framework is shown below. Note tha
 
 ```
 <!-- default slide template for the framework io2012 -->
-<slide class="{{ class }}" id="{{ id }}" style="background:{{bg}};">
+<slide class="{{ slide.class }}" id="{{ slide.id }}" style="background:{{ slide.bg }};">
   <hgroup>
-    {{{ header }}}
+    {{{ slide.header }}}
   </hgroup>
   <article>
-    {{{ content }}}
+    {{{ slide.content }}}
   </article>
 </slide>
 ```
@@ -78,18 +78,18 @@ Sometimes it takes more than CSS to achieve a certain layout and style for your 
 ### Define Layout ###
 
 ```
-<slide class="{{ class }}" id="{{ id }}">
+<slide class="{{ slide.class }}" id="{{ slide.id }}">
   <hgroup>
-    {{{ header }}}
+    {{{ slide.header }}}
   </hgroup>
   <article>
     <hr noshade size=4 color='red'>  
-    {{{ content }}}  
+    {{{ slide.content }}}  
     <div class='left' style='float:left;width:48%'>
-     {{{ left }}}
+     {{{ slide.left.html }}}
     </div>    
     <div class='right' style='float:right;width:48%'>
-     {{{ right }}}
+     {{{ slide.right.html }}}
     </div>
   </article>
 </slide>
@@ -131,12 +131,12 @@ Layouts can be used to simplify slide design considerably and keep things DRY. S
 Consider the following use-case. Suppose you want to add a footer to all slides including a logo. An obvious way to do it is to rewrite the default slide template, adding the footer after `{{{ content }}}`, and saving it as `slide.html` in the `assets/layouts` folder. Note that user define layouts override system layouts of the same name.
 
 ```
-<slide class="{{ class }}" id="{{ id }}">
+<slide class="{{ slide.class }}" id="{{ slide.id }}">
   <hgroup>
-    {{{ header }}}
+    {{{ slide.header }}}
   </hgroup>
   <article>
-    {{{ content }}}  
+    {{{ slide.content }}}  
     <footer class = 'logo'>
       <img src = 'path/to/logo'></img>
     </footer>
@@ -146,15 +146,16 @@ Consider the following use-case. Suppose you want to add a footer to all slides 
 
 There are two reasons this is not efficient. One, it is not DRY and repeats code unnecessarily. Two, when the default layout is modified, you need to manually modify the custom layout to ensure that layouts are in sync. This could happen when you decide to use a different HTML5 slide framework, which has a different markup for slides. This is where layout inheritance comes to play. 
 
-Note that while defining your custom slide layout, you are essentially replacing the `{{{ content }}}` placeholder in the slide layout by `{{{ content }}}` + footer. Slidify provides a mechanism, where layouts can inherit from a parent layout, thereby simplifying the template considerably and keeping thing DRY. 
+Note that while defining your custom slide layout, you are essentially replacing the `{{{ slide.content }}}` placeholder in the slide layout by `{{{ slide.content }}}` + footer. Slidify provides a mechanism, where layouts can inherit from a parent layout, thereby simplifying the template considerably and keeping thing DRY. 
 
-The modified layout for this use-case using inheritance is shown below. The YAML front matter indicates that this template inherits from `slide`, which is the default slide layout. The body of the layout is used to replace `{{{ content }}}` in the parent layout, thereby achieving what we wanted.
+The modified layout for this use-case using inheritance is shown below. The YAML front matter indicates that this template inherits from `slide`, which is the default slide layout. The body of the layout is used to replace `{{{ slide.content }}}` in the parent layout, thereby achieving what we wanted.
 
 ```
 ---
 layout: slide
+replace: slide.content
 ---
-{{{ content }}}
+{{{ slide.content }}}
 <footer class = 'logo'>
   <img src = 'path/to/logo'></img>
 </footer>
@@ -171,13 +172,14 @@ Note that the placeholders `w1` and `w2` are parameters that control the width o
 ```
 ---
 layout: slide
+replace: slide.content
 ---
-{{{ content }}}  
-<div class='left' style='float:left;width:{{{ w1 }}}'>
- {{{ left }}}
+{{{ slide.content }}}  
+<div class='left' style='float:left;width:{{{ slide.w1 }}}'>
+ {{{ slide.left.html }}}
 </div>    
-<div class='right' style='float:right;width:{{{ w2 }}}'>
- {{{ right }}}
+<div class='right' style='float:right;width:{{{ slide.w2 }}}'>
+ {{{ slide.right.html }}}
 </div>
 ```
 
