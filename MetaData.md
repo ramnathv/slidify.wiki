@@ -5,7 +5,7 @@ I need to come up with a more consistent set of names for slide and deck level m
 | **Variable**    | **Description**                       |
 |-----------------|---------------------------------------|
 | `page.content`  | The rendered content of the page      |
-| `page.title`    | The title of the page                 |
+| `page.title`    | The title of the page                 | 
 | `page.date`     | The date assigned to the page         |
 | `page.tags`     | The list of tags assigned to the page |
 | `page.file`     | The filename with extension .Rmd      |
