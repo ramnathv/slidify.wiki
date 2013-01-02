@@ -32,6 +32,8 @@ Note: Any custom front matter that you specify will be available under `page`. F
 | `slide.blocks`  | The slide blocks which are not named  |
 | `slide.rendered`| The rendered slide                    |
  
-***TO DO***
+**TO DO**
 
 1. I should modify the paths variable to `page.urls` so that `page.url` can be used to refer to the url of the page. Hence, `page.urls` will contain `lib`, `framework`, `assets`, `highlighters`, `widgets` etc.
+
+2. I should revisit names for layouts. One option is to follow `jekyll` and use `default.html`, `page.html` and `post.html`.
