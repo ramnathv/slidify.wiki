@@ -36,4 +36,4 @@ Note: Any custom front matter that you specify will be available under `page`. F
 
 1. I should modify the paths variable to `page.urls` so that `page.url` can be used to refer to the url of the page. Hence, `page.urls` will contain `lib`, `framework`, `assets`, `highlighters`, `widgets` etc.
 
-2. I should revisit names for layouts. One option is to follow `jekyll` and use `default.html`, `page.html` and `post.html`.
+2. I should revisit names for layouts. One option is to follow `jekyll` and `ruhoh` and use `default.html`, `page.html` and `post.html`. Every framework can specify a default layout. This will allow slide generation frameworks to just use the default layout, while blog generation frameworks can use page or post.
