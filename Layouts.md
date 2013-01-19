@@ -8,7 +8,7 @@ A layout is a mustache template that specifies the markup to be used while rende
 
 ### Slide
 
-Consider a simple text slide shown below. 
+Consider a simple slide shown below.
 
 ```
 --- .class1 #id1 bg:yellow
@@ -42,7 +42,7 @@ $content
 
 ### Layout
 
-The default slide layout used by the `io2012` framework is shown below. Note that the mustache template has placeholders for the metadata and content elements returned by the parser.
+The default slide layout used by the `io2012` framework is shown below. It is a mustache template with placeholders for the metadata and content elements returned by the parser. The slide element `slide$x` is referenced in the template as `slide.x`.
 
 ```
 <!-- default slide template for the framework io2012 -->
