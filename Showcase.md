@@ -3,6 +3,7 @@
 1. [Slidify: An easy way to make HTML5 presentations](http://adamloy.com/2013/01/16/slidify/)
 2. [Data Visualization for Education](http://jaredknowles.com/journal/2013/2/3/data-visualization-for-education)
 3. [Slideshows in R](http://r-norberg.blogspot.ca/2013/02/slideshows-in-r.html)
+4. [Slides with knitr and slidify](http://learningdata.wordpress.com/2012/11/16/slides-with-knitr-and-slidify/)
 
 ## Presentations
 
