@@ -11,3 +11,4 @@
 | [Data Visualization for Education](http://jknowles.github.com/Jan2013SDPtalk) | [Source](https://github.com/jknowles/Jan2013SDPtalk)     |
 | [Data Analysis: Coursera]() | [Source](https://github.com/jtleek/dataanalysis) |
 | [Statistical Graphics in R](http://rpubs.com/rnorberg/3117) | |
+| [Getting Started with Shiny](http://cpsievert.github.com/slides/shiny/)     | [Source](https://github.com/cpsievert/cpsievert.github.com/tree/master/slides/shiny)
