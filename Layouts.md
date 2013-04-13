@@ -18,6 +18,8 @@ Consider a simple slide shown below.
 Slide Contents
 ```
 
+Note: Each slide needs to be preceeded by `---` this denotes the beginning of a new slide and the end of the previous slide. 
+
 ### Parsed Slide
 
 Slidify parses this slide into metadata and content elements.
