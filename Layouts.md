@@ -18,6 +18,7 @@ Consider a simple slide shown below.
 Slide Contents
 ```
 
+Note: the end of a slide is denoted by "---"
 
 ### Parsed Slide
 
