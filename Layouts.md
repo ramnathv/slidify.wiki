@@ -18,8 +18,6 @@ Consider a simple slide shown below.
 Slide Contents
 ```
 
-Note: the end of a slide is denoted by "---"
-
 ### Parsed Slide
 
 Slidify parses this slide into metadata and content elements.
