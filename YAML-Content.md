@@ -19,7 +19,7 @@ Below is an example of typical YAML content at the head of your Rmd document.
 * **framework**: The HTML5 slide framework to use.
 * **highlighter**: The highlighter to be used for your syntax
 * **hitheme**: The highlighter theme
-* **widgets**: Include widgets as necessary.
+* **widgets**: Include widgets as necessary, see [[widgets]] for more information
 * **mode**: How the document should be prepared. Note, *standalone* uses CDN, so you will require an internet connection to present this as a single file. *selfcontained*, everything in one folder (usually author()), draft DESCRIPTION_NEEDED
 
 ### R Code/Message/Warning Suppression
