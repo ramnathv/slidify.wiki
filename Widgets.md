@@ -33,7 +33,9 @@ A widget needs to follow some conventions with regard to its folder structure.
 
 1. By default, Slidify looks for assets in two folders named `css` and `js`. All css files are included in the head of the document, while all javascripts are loaded after the body tag.
 
-2. If you have different names for your asset folders, or want more control over what assets are included, and where in the document, you can include a `config.yml` file. Let us take the example of the widget `scianimator`. The default behavior was not desired in this case, for two reasons:
+2. If you have different names for your asset folders, or want more control over what assets are included, and where in the document, you can include a `config.yml` file. 
+
+Let us take the example of the widget `scianimator`. The default behavior was not desired in this case, for two reasons:
 
    - The css folder consists of multiple stylesheets, of which only the base stylesheet and one of the themes needs to be included. 
 
