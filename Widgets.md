@@ -39,7 +39,7 @@ A widget needs to follow some conventions with regard to its folder structure.
 
    - The js folder consists of multiple javascripts, of which only one needs to be included. Moreover, for the animations to be displayed correctly, the script should be included in the head of the document. 
 
-The `config.yml` file below provided the desired control, by clearly specifying which assets. Moroever, the `jshead` key specifies javascript assets that need to be included in the head of the document. 
+The `config.yml` file below provided the desired control, by clearly specifying which assets to include. The `jshead` key specifies javascript assets that need to be included in the head of the document. Note that all asset paths are specified relative to the widget folder.
 
 ```yaml
 scianimator:
