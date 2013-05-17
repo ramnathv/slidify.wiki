@@ -35,9 +35,9 @@ A widget needs to follow some conventions with regard to its folder structure.
 
 2. If you have different names for your asset folders, or want more control over what assets are included, and where in the document, you can include a `config.yml` file. Let us take the example of the widget `scianimator`. The default behavior was not desired in this case, for two reasons:
 
-- The css folder consists of multiple stylesheets, of which only the base stylesheet and one of the themes needs to be included. 
+   - The css folder consists of multiple stylesheets, of which only the base stylesheet and one of the themes needs to be included. 
 
-- The js folder consists of multiple javascripts, of which only one needs to be included. Moreover, for the animations to be displayed correctly, the script should be included in the head of the document. 
+   - The js folder consists of multiple javascripts, of which only one needs to be included. Moreover, for the animations to be displayed correctly, the script should be included in the head of the document. 
 
 The `config.yml` file below provided the desired control, by clearly specifying which assets. Moroever, the `jshead` key specifies javascript assets that need to be included in the head of the document. 
 
