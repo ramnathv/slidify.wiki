@@ -28,7 +28,7 @@ Note: Any custom front matter that you specify will be available under `page`. F
 | `slide.id`      | The id assigned to the slide          |
 | `slide.class`   | The class assigned to the slide       |
 | `slide.bg`      | The background assigned to the slide  |
-| `slide.block`   | The slide block named block           |
+| `slide.myblock`   | The slide block named myblock           |
 | `slide.blocks`  | The slide blocks which are not named  |
 | `slide.rendered`| The rendered slide                    |
  
