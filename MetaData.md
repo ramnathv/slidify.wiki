@@ -12,6 +12,9 @@ I need to come up with a more consistent set of names for slide and deck level m
 | `page.link`     | The filename with extention .html     |
 | `page.filename` | The filename without any extension    |
 | `page.raw`      | The contents of the .Rmd file         |
+| `page.urls.framework`| Relative path to the framework   |
+| `page.urls.highlighter` | Relative path to the highlighter|
+| `page.urls.widgets` | Relative path to the widgets folder |
 
 Note: Any custom front matter that you specify will be available under `page`. For example, if you specify `custom_css: true` in a page's front matter, that value will be available in templates as `page.custom_css`
 
