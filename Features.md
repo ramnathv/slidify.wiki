@@ -1,9 +1,9 @@
 This is a draft highlighting key features of slidify.
 
 1. Author using `markdown`.
-2. Choose an HTML5 `framework`
 2. Embed Code Chunks with `knitr`
-3. Customize using `layouts`
+3. Style using `frameworks`
+4. Customize using `layouts`
 5. Extend using `widgets`
 6. Publish using `git`
 
