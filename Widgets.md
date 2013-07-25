@@ -51,7 +51,7 @@ scianimator:
 
 ## More
 
-A widget can also contain an html file of the same name, which gets included verbatim after the body tag. For example, the disqus widget contains the following html. The widget can be positioned on a page using `<div id="disqus_thread"></div>`
+A widget can also contain an html file of the same name, which gets included inline after the body tag. For example, the disqus widget contains the following html. The widget can be positioned on a page using `<div id="disqus_thread"></div>`
 
 ```html
 <script>
