@@ -77,8 +77,9 @@ For now, the YAML solution looks the simplest.
 
 My recent update to Slidify on github, now allows arbitrary multi-line YAML at the top of the slide. So, the masthead slide can now be represented as
 
-``` &masthead
+```yaml
 --- {
+tpl : masthead
 menu:
   - {item: Home, href: "#", class: active}
   - {item: About, href: "about.html"}
