@@ -72,3 +72,19 @@ $(document).ready(function(){
 An alternate to the javascript solution is to find a way to specify additional classes for arbitrary elements using a simple syntax, or to run it through `rQuery` to achieve the same effect as `jQuery`.
 
 For now, the YAML solution looks the simplest.
+
+### Update
+
+My recent update to Slidify on github, now allows arbitrary multi-line YAML at the top of the slide. So, the masthead slide can now be represented as
+
+``` &masthead
+--- {
+menu:
+  - {item: Home, href: "#", class: active}
+  - {item: About, href: "about.html"}
+}
+
+## Slide Title
+
+Some contents of the slide
+```
