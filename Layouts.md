@@ -98,18 +98,18 @@ Sometimes it takes more than CSS to achieve a certain layout and style for your 
  
 ### Write Slide ###
 
-The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. You can define any portion of your slide as a named block by using an empty line and three stars `***` followed by the block name.
+The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. You can define any portion of your slide as a named block by using an empty line and three stars `***` followed by the block name, prefixed with an equal sign. (This is just shortcut for a longer-form yaml representation `{name: block-name}`
 ```
 ## Two Column Layout   
 This slide has two columns
     
-*** left
+*** =left
     
 - point 1
 - point 2
 - point 3
     
-*** right
+*** =right
 
 - point 1
 - point 2
