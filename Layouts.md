@@ -2,6 +2,14 @@ Use-Cases:
 
 1. [SO Two Column](http://stackoverflow.com/questions/13414028/two-column-layout-with-text-and-knitr-chunk)
 
+Main Ideas:
+
+1. Introduction
+2. Slide Properties
+3. Layouts
+4. Inheritance
+5. Blocks
+
 ---
 
 A layout is a mustache template that specifies the markup to be used while rendering a slide deck. Layouts allow a clean separation of content from design, thereby allowing the same markdown document to be rendered using multiple HTML5 frameworks. The best way to understand layouts is to follow a slide through slidify
