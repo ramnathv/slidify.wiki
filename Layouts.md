@@ -19,7 +19,7 @@ A layout is a mustache template that specifies the markup to be used while rende
 Consider a simple slide shown below.
 
 ```
---- .class1 #id1 bg:yellow
+--- {class: class1, id: id1, bg: yellow}
 
 ## Slide Title
 
@@ -51,7 +51,7 @@ $content
 
 ### Layout
 
-The default slide layout used by the `io2012` framework is shown below. It is a mustache template with placeholders for the metadata and content elements returned by the parser. The slide element `slide$x` is referenced in the template as `slide.x`.
+The default slide layout used by the `io2012` framework is shown below. It is a mustache template with placeholders for the metadata and content elements returned by the parser. The slide element `slide$foo` is referenced in the template as `slide.foo`.
 
 ```
 <!-- default slide template for the framework io2012 -->
@@ -106,18 +106,19 @@ Sometimes it takes more than CSS to achieve a certain layout and style for your 
  
 ### Write Slide ###
 
-The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. You can define any portion of your slide as a named block by using an empty line and three stars `***` followed by the block name, prefixed with an equal sign. (This is just shortcut for a longer-form yaml representation `{name: block-name}`
+The `header` and `content` elements in the template are automatically included in the results of the parser. However, the elements `left` and `right` are blocks that need to be specified explicitly in your slide. A block is marked using three stars, `***` and you can specify its name as a property in the YAML that follows the three stars (Slidify also provides a shortcut for some commonly used properties. E.g. you can replace `{name: left}` with `=left` and it will automatically be expanded by Slidify)
+
 ```
 ## Two Column Layout   
 This slide has two columns
     
-*** =left
+*** {name: left}
     
 - point 1
 - point 2
 - point 3
     
-*** =right
+*** {name: right}
 
 - point 1
 - point 2
@@ -201,13 +202,13 @@ You can include arbitrary metadata for any slide using `key:value` pairs.
 ### Two Column Layout   
 This slide has two columns
     
-*** left
+*** =left
     
 - point 1
 - point 2
 - point 3
     
-*** right
+*** =right
 
 - point 1
 - point 2
