@@ -20,10 +20,10 @@ Below is an example of typical YAML content at the head of your Rmd document.
 | **highlighter**| The highlighter to be used for syntax highlighting source code. |
 | **hitheme** | The syntax highlighting theme to use |
 | **widgets** | Widgets to include. See [[widgets]] for more information |
-| **mode**   | How the document should be prepared. 
-  - **standalone** creates a single HTML file that can be shared, but it uses CDN for library assets, so you will require an internet connection to view the presentation. 
-  - **selfcontained**, bundles everything in a single folder (usually author()) and can be pushed to github/dropbox or shared as a zipped file, viewable offline
-  -  **draft** delivers all library assets from your R package installation, allowing you to experiment with different frameworks, highlighters and widgets, without worrying about cluttering your working folder. The html file created is NOT portable, since all paths are hard coded to your computer. |
+| **mode**   | How the document should be prepared 
+                 - **standalone** creates a single HTML file that can be shared, but it uses CDN for library assets, so you will require an internet connection to view the presentation. 
+                 - **selfcontained**, bundles everything in a single folder (usually author()) and can be pushed to github/dropbox or shared as a zipped file, viewable offline
+                 -  **draft** delivers all library assets from your R package installation, allowing you to experiment with different frameworks, highlighters and widgets, without worrying about cluttering your working folder. The html file created is NOT portable, since all paths are hard coded to your computer. |
 
 * **title**: The title of your presentation, this appears on the first slide and, depending on the framework  chosen, in the title bar of your browser.
 * **subtitle**: The subtitle, this appears directly below the title on your first slide
