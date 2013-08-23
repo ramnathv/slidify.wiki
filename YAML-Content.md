@@ -12,6 +12,15 @@ Below is an example of typical YAML content at the head of your Rmd document.
     mode        : selfcontained # {standalone, draft}
     ---
 
+| **Variable**    | **Description**                       |
+|-----------------|---------------------------------------|
+| **title**  | The title of your presentation, this appears on the first slide and, depending on the framework  chosen, in the title bar of your browser.  |
+| **subtitle** | The subtitle, this appears directly below the title on your first slide |
+| **framework** | The HTML5 document framework to use. Slidify supports more than 15 different frameworks |
+| **highlighter**| The highlighter to be used for syntax highlighting source code. |
+| **hitheme** | The syntax highlighting theme to use |
+| **widgets** | Widgets to include. See [[widgets]] for more information |
+
 * **title**: The title of your presentation, this appears on the first slide and, depending on the framework  chosen, in the title bar of your browser.
 * **subtitle**: The subtitle, this appears directly below the title on your first slide
 * **author**: Your or your company's name
