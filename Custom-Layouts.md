@@ -63,8 +63,10 @@ __Javascript__
 ```js
 $(document).ready(function(){
  $('div.masthead > h3').addClass('muted')
- $('div.masthead > ul').addClass('nav')
-  .addClass('nav-pills').addClass('pull-right');
+ $('div.masthead > ul')
+   .addClass('nav')
+   .addClass('nav-pills')
+   .addClass('pull-right');
  $('div.masthead > ul > li:first').addClass('active')
 });
 ```
