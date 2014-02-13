@@ -20,20 +20,20 @@ Note: Any custom front matter that you specify will be available under `page`. F
 
 **Slide**
 
-| **Variable**    | **Description**                       |
-|-----------------|---------------------------------------|
-| `slide.title`   | The title of the slide with no markup |
-| `slide.header`  | The title of the slide with markup    |
-| `slide.level`   | The title header level (h1 - h6)      |
-| `slide.content` | The contents of the slide sans header |
-| `slide.html`    | The contents of the slide with header |
-| `slide.num`     | The number of the slide               |
-| `slide.id`      | The id assigned to the slide          |
-| `slide.class`   | The class assigned to the slide       |
-| `slide.bg`      | The background assigned to the slide  |
-| `slide.myblock`   | The slide block named myblock           |
-| `slide.blocks`  | The slide blocks which are not named  |
-| `slide.rendered`| The rendered slide                    |
+| **Variable**    | **Description**                       | **Type**
+|-----------------|---------------------------------------|----------
+| `slide.title`   | The title of the slide with no markup | Text
+| `slide.header`  | The title of the slide with markup    | HTML
+| `slide.level`   | The title header level (h1 - h6)      | Number
+| `slide.content` | The contents of the slide sans header | HTML
+| `slide.html`    | The contents of the slide with header | HTML
+| `slide.num`     | The number of the slide               | Number
+| `slide.id`      | The id assigned to the slide          | Text
+| `slide.class`   | The class assigned to the slide       | List
+| `slide.bg`      | The background assigned to the slide  | Text
+| `slide.block`   | The slide block named block           | List
+| `slide.blocks`  | The slide blocks which are not named  | List
+| `slide.rendered`| The rendered slide                    | HTML
  
 **TO DO**
 
