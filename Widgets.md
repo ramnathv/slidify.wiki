@@ -6,7 +6,7 @@ Shown below are the contents of the `mathjax` widget folder.
 
 `mathjax.html` is a mustache layout that specifies how this widget would be inserted into a slide deck. Note that it serves `mathjax` from a CDN when you are connected to the internet, and if not, it switches to a stripped down local version. The mustache variable `url.widgets`, specifies the path to the location of the widgets folder in the root directory, so that it is served correctly.
 
-```
+```html
 <!-- MathJax: Fall back to local if CDN offline but local image fonts are not supported (saves >100MB) -->
 <script type="text/x-mathjax-config">
   MathJax.Hub.Config({
