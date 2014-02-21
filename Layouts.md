@@ -57,7 +57,7 @@ $content
 
 The default slide layout used by the `io2012` framework is shown below. It is a mustache template with placeholders for the metadata and content elements returned by the parser. The slide element `slide$foo` is referenced in the template as `slide.foo`.
 
-```
+```html
 <!-- default slide template for the framework io2012 -->
 <slide class="{{ slide.class }}" id="{{ slide.id }}" style="background:{{ slide.bg }};">
   <hgroup>
@@ -73,7 +73,7 @@ The default slide layout used by the `io2012` framework is shown below. It is a 
 
 Slidify uses `whisker` to render the final html by passing the parsed data to the layout file.
 
-```
+```html
 <slide class="class1" id="id" style="background:yellow;">
   <hgroup>
     <h2>Slide Title</h2>
@@ -90,7 +90,7 @@ Sometimes it takes more than CSS to achieve a certain layout and style for your 
 
 ### Define Layout ###
 
-```
+```html
 <slide class="{{ slide.class }}" id="{{ slide.id }}">
   <hgroup>
     {{{ slide.header }}}
@@ -144,7 +144,7 @@ Layouts can be used to simplify slide design considerably and keep things DRY. S
 
 Consider the following use-case. Suppose you want to add a footer to all slides including a logo. An obvious way to do it is to rewrite the default slide template, adding the footer after `{{{ content }}}`, and saving it as `slide.html` in the `assets/layouts` folder. Note that user define layouts override system layouts of the same name.
 
-```
+```html
 <slide class="{{ slide.class }}" id="{{ slide.id }}">
   <hgroup>
     {{{ slide.header }}}
@@ -183,7 +183,7 @@ Slidify layouts can accept arbitrary parameters which expands its power. Let us 
 
 Note that the placeholders `w1` and `w2` are parameters that control the width of the two columns, and are provided by the slide.
 
-```
+```html
 ---
 layout: slide
 replace: slide.content
@@ -201,7 +201,7 @@ replace: slide.content
 
 You can include arbitrary metadata for any slide using `key:value` pairs.
 
-```
+```html
 --- &twocol w1:40% w2:60%
 ### Two Column Layout   
 This slide has two columns
