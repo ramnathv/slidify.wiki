@@ -16,7 +16,11 @@ A layout is a mustache template that specifies the markup to be used while rende
 
 ### Slide
 
-Consider a simple slide shown below.
+Consider a simple slide shown below. There are three elements to this slide
+
+1. `---`   slide separator
+2. `{...}` slide properties, should be valid yaml
+3. `## Slide Title ...` slide contents
 
 ```
 --- {class: class1, id: id1, bg: yellow}
