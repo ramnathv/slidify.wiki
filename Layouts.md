@@ -34,7 +34,7 @@ Note: Each slide needs to be preceeded by `---` this denotes the beginning of a 
 
 ### Parsed Slide
 
-Slidify parses this slide into metadata and content elements.
+Slidify parses this slide as
 
 ```
 $id
