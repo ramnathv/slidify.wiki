@@ -3,4 +3,4 @@
 - [[Features]]
 - [[Layouts]]
 - [[Widgets]]
-- [[Page-Properties]]
+- [[Page-Properties]] (YAML Content)
