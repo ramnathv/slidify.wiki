@@ -13,3 +13,4 @@
 | [Data Analysis: Coursera]() | [Source](https://github.com/jtleek/dataanalysis) |
 | [Statistical Graphics in R](http://rpubs.com/rnorberg/3117) | |
 | [Getting Started with Shiny](http://cpsievert.github.com/slides/shiny/)     | [Source](https://github.com/cpsievert/cpsievert.github.com/tree/master/slides/shiny)
+|[Basic Course of R (in Spanish)](http://frahik.github.io/Curso/)| [Source](http://github.com/frahik/Curso/)
